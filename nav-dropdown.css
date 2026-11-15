@@ -1,0 +1,115 @@
+/* Products dropdown for the main navigation (works with existing style.css tokens) */
+.nav-links > li { position: relative; }
+
+.nav-caret {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-left: 7px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg) translateY(-2px);
+  transition: var(--transition);
+}
+
+.has-dropdown:hover .nav-caret,
+.has-dropdown:focus-within .nav-caret {
+  transform: rotate(225deg) translateY(-1px);
+}
+
+.nav-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: -16px;
+  min-width: 270px;
+  background: #ffffff;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.14);
+  padding: 8px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: var(--transition);
+  z-index: 1100;
+}
+
+/* invisible bridge so the menu doesn't close while moving the pointer */
+.nav-dropdown-menu::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: 0;
+  right: 0;
+  height: 12px;
+}
+
+.has-dropdown:hover .nav-dropdown-menu,
+.has-dropdown:focus-within .nav-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.nav-dropdown-menu a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.nav-dropdown-menu a:hover {
+  background: var(--bg-surface);
+  color: var(--brand-blue-bright);
+}
+
+.nav-dropdown-menu img {
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  object-fit: cover;
+  border: 1px solid var(--border-subtle);
+}
+
+.nav-dropdown-menu small {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: var(--text-dim);
+}
+
+@media (max-width: 768px) {
+  .nav-links > li { width: 100%; }
+  .nav-caret { display: none; }
+  .nav-dropdown-menu {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    box-shadow: none;
+    border: none;
+    background: transparent;
+    min-width: 0;
+    padding: 8px 0 0 14px;
+  }
+  .nav-dropdown-menu::before { display: none; }
+}
+
+/* Keep the (now longer) desktop menu on a single line */
+@media (min-width: 769px) {
+  .nav-links { gap: clamp(10px, 1.25vw, 20px); }
+  .nav-link { white-space: nowrap; font-size: 0.88rem; }
+  .nav-actions { gap: 10px; }
+  .nav-actions .btn-whatsapp-compact span { display: none; }
+  .nav-actions .btn-whatsapp-compact { padding: 9px 11px; }
+  .nav-cta { padding: 10px 18px; font-size: 0.88rem; }
+}
+@media (min-width: 769px) and (max-width: 1120px) {
+  .nav-cta { display: none; }
+  .nav-link { font-size: 0.8rem; }
+  .brand-logo-img { height: 38px; }
+}
