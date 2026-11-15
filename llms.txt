@@ -8,6 +8,7 @@ Pan Global Infotech is an IT hardware and software company based in Mulund West,
 
 - [Hardware Division](https://panglobalinfotech.in/#hardware): Commercial laptops & desktops, enterprise servers, networking, AMC, chip-level repair.
 - [Software Division](https://panglobalinfotech.in/#software): Licensed software sales, custom ERP/CRM, GST billing software with free demo.
+- [Windows Billing Software (Bill-E)](https://panglobalinfotech.in/billing-software.html): Windows-based billing and business management software with GST invoicing, sales, purchases, inventory, customer/supplier records, reports and data backup. Free demo available.
 - [Billing & CRM Software](https://panglobalinfotech.in/#billing-software): Ready-to-deploy GST billing software and custom CRM software with a free demo.
 - [FAQ](https://panglobalinfotech.in/#faq): Common questions about hardware, AMC, and service areas.
 - [Contact](https://panglobalinfotech.in/#contact): Phone, email, office address, and inquiry form.
