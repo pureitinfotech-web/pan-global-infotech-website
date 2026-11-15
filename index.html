@@ -36,6 +36,7 @@
 
   <!-- Main Stylesheet -->
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="nav-dropdown.css">
 
   <!-- AOS (Animate On Scroll) Library -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
@@ -254,6 +255,12 @@
           <li><a href="#about" class="nav-link">About Us</a></li>
           <li><a href="#hardware" class="nav-link">Hardware Division</a></li>
           <li><a href="#software" class="nav-link">Software Division</a></li>
+          <li class="has-dropdown">
+            <a href="billing-software.html" class="nav-link" aria-haspopup="true">Products<span class="nav-caret" aria-hidden="true"></span></a>
+            <div class="nav-dropdown-menu">
+              <a href="billing-software.html"><img src="assets/bill-e-logo-480.webp" alt="" width="30" height="30"><span>Windows Billing Software<small>Bill-E &middot; GST Billing &amp; Inventory</small></span></a>
+            </div>
+          </li>
           <li><a href="#brands" class="nav-link">Brands</a></li>
           <li><a href="#service-areas" class="nav-link">Service Areas</a></li>
           <li><a href="#configurator" class="nav-link">Instant Quote</a></li>
@@ -1096,6 +1103,7 @@
         <div class="footer-col">
           <h4 class="footer-heading">Software Division</h4>
           <ul class="footer-links">
+            <li><a href="billing-software.html">Windows Billing Software (Bill-E)</a></li>
             <li><a href="#billing-software">Billing &amp; CRM Software (Free Demo)</a></li>
             <li><a href="#software">Customised ERP &amp; CRM</a></li>
             <li><a href="#software">GST Invoicing &amp; Billing Systems</a></li>
