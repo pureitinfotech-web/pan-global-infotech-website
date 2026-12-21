@@ -13,6 +13,26 @@ Pan Global Infotech is an IT hardware and software company based in Mulund West,
 - [FAQ](https://panglobalinfotech.in/#faq): Common questions about hardware, AMC, and service areas.
 - [Contact](https://panglobalinfotech.in/#contact): Phone, email, office address, and inquiry form.
 
+## Website pages
+
+- [About Us](https://panglobalinfotech.in/about.html)
+- [IT Hardware](https://panglobalinfotech.in/it-hardware.html): laptops, desktops, servers, networking, printers, CCTV.
+- [Computer AMC Services](https://panglobalinfotech.in/computer-amc-services.html)
+- [Laptop Repair in Mulund](https://panglobalinfotech.in/laptop-repair-mulund.html)
+- [Networking Infrastructure](https://panglobalinfotech.in/networking-infrastructure.html)
+- [IT Services](https://panglobalinfotech.in/it-services.html)
+- [Server Support in Mumbai](https://panglobalinfotech.in/server-support-mumbai.html)
+- [Service Areas](https://panglobalinfotech.in/service-areas.html): Mulund, Thane, Bhandup, Ghatkopar, Mumbai.
+- [Software Solutions](https://panglobalinfotech.in/software-solutions.html)
+- [Products](https://panglobalinfotech.in/products.html): Bill-E, GST Billing, CRM, Inventory, Custom ERP, Custom Business Applications.
+- [AI Solutions](https://panglobalinfotech.in/ai-solutions.html): AI chatbots, AI agents, workflow automation. Not an official partner of AI vendors.
+- [Cybersecurity](https://panglobalinfotech.in/cybersecurity.html)
+- [Cloud Solutions](https://panglobalinfotech.in/cloud-solutions.html)
+- [Microsoft Licensing](https://panglobalinfotech.in/microsoft-licensing.html)
+- [Industries](https://panglobalinfotech.in/industries.html)
+- [Blog](https://panglobalinfotech.in/blog.html)
+- [Contact Us](https://panglobalinfotech.in/contact.html)
+
 ## Contact
 
 - Phone/WhatsApp: +91 7021478955

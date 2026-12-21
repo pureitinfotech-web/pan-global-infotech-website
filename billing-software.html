@@ -36,6 +36,7 @@
   <!-- Main site stylesheet + shared nav dropdown + product page styles -->
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="nav-dropdown.css">
+  <link rel="stylesheet" href="site-pages.css">
   <link rel="stylesheet" href="billing-software.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
 
@@ -167,21 +168,18 @@
 
       <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
         <ul class="nav-links">
-          <li><a href="index.html#home" class="nav-link">Home</a></li>
-          <li><a href="index.html#about" class="nav-link">About Us</a></li>
-          <li><a href="index.html#hardware" class="nav-link">Hardware Division</a></li>
-          <li><a href="index.html#software" class="nav-link">Software Division</a></li>
-          <li class="has-dropdown">
-            <a href="billing-software.html" class="nav-link active" aria-haspopup="true">Products<span class="nav-caret" aria-hidden="true"></span></a>
-            <div class="nav-dropdown-menu">
-              <a href="billing-software.html"><img src="assets/bill-e-logo-480.webp" alt="" width="30" height="30"><span>Windows Billing Software<small>Bill-E · GST Billing &amp; Inventory</small></span></a>
-            </div>
-          </li>
-          <li><a href="index.html#brands" class="nav-link">Brands</a></li>
-          <li><a href="index.html#service-areas" class="nav-link">Service Areas</a></li>
-          <li><a href="index.html#configurator" class="nav-link">Instant Quote</a></li>
-          <li><a href="index.html#faq" class="nav-link">FAQ</a></li>
-          <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li class="has-dropdown"><a href="it-hardware.html" class="nav-link" aria-haspopup="true">IT Hardware<span class="nav-caret" aria-hidden="true"></span></a><div class="nav-dropdown-menu"><a href="computer-amc-services.html"><span>Computer AMC Services</span></a><a href="laptop-repair-mulund.html"><span>Laptop Repair in Mulund</span></a><a href="networking-infrastructure.html"><span>Networking Infrastructure</span></a></div></li>
+          <li class="has-dropdown"><a href="it-services.html" class="nav-link" aria-haspopup="true">IT Services<span class="nav-caret" aria-hidden="true"></span></a><div class="nav-dropdown-menu"><a href="server-support-mumbai.html"><span>Server Support in Mumbai</span></a><a href="service-areas.html"><span>Service Areas</span></a></div></li>
+          <li class="has-dropdown"><a href="software-solutions.html" class="nav-link" aria-haspopup="true">Software Solutions<span class="nav-caret" aria-hidden="true"></span></a><div class="nav-dropdown-menu"><a href="custom-erp-software.html"><span>Custom ERP Software</span></a><a href="custom-business-applications.html"><span>Custom Business Applications</span></a></div></li>
+          <li class="has-dropdown"><a href="ai-solutions.html" class="nav-link" aria-haspopup="true">AI Solutions<span class="nav-caret" aria-hidden="true"></span></a><div class="nav-dropdown-menu"><a href="ai-chatbot-development.html"><span>AI Chatbot Development</span></a><a href="ai-agent-development.html"><span>AI Agent Development</span></a><a href="ai-automation.html"><span>AI Automation</span></a></div></li>
+          <li><a href="cybersecurity.html" class="nav-link">Cybersecurity</a></li>
+          <li><a href="cloud-solutions.html" class="nav-link">Cloud Solutions</a></li>
+          <li class="has-dropdown"><a href="products.html" class="nav-link active" aria-haspopup="true">Products<span class="nav-caret" aria-hidden="true"></span></a><div class="nav-dropdown-menu"><a href="billing-software.html"><span>Bill-E Windows Billing Software</span></a><a href="gst-billing-software.html"><span>GST Billing Software</span></a><a href="crm-software.html"><span>CRM Software</span></a><a href="inventory-management-software.html"><span>Inventory Management Software</span></a><a href="microsoft-licensing.html"><span>Microsoft Licensing</span></a></div></li>
+          <li><a href="industries.html" class="nav-link">Industries</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
         </ul>
       </nav>
 
@@ -590,6 +588,7 @@
   <div class="bs-toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="site-config.js"></script>
   <script src="script.js"></script>
   <script src="bill-e-config.js"></script>
   <script src="billing-software.js"></script>
