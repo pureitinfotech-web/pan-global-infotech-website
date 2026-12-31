@@ -19,7 +19,7 @@ window.BILLE_CONFIG = {
   //  1) YouTube: paste the video ID only (e.g. "dQw4w9WgXcQ" from youtube.com/watch?v=dQw4w9WgXcQ)
   //  2) Uploaded file: put the file in /assets/ and set videoFile: "assets/bill-e-demo.mp4"
   // Leave both empty to show a "Demo video coming soon" panel.
-  youtubeVideoId: "",
+  youtubeVideoId: "LT48s6JeCMs",
   videoFile: "",
 
   // PRICING — leave `plans` empty to show "Contact Us for Pricing".
