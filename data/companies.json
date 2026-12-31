@@ -41,6 +41,27 @@
       "website": "",
       "industry": "",
       "active": true
+    },
+    {
+      "name": "NSS College of Pharmacy",
+      "logo": "assets/companies/nss-college-of-pharmacy.webp",
+      "website": "",
+      "industry": "Education",
+      "active": true
+    },
+    {
+      "name": "Octarine Studio",
+      "logo": "assets/companies/octarine-studio.webp",
+      "website": "",
+      "industry": "Creative & Design",
+      "active": true
+    },
+    {
+      "name": "Sattva Quannt Securitiez",
+      "logo": "assets/companies/sattva-quannt-securitiez.webp",
+      "website": "",
+      "industry": "Financial Services",
+      "active": true
     }
   ]
 }
