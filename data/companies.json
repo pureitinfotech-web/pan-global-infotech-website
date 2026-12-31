@@ -1,0 +1,46 @@
+{
+  "companies": [
+    {
+      "name": "BizExpress",
+      "logo": "assets/companies/bizexpress.webp",
+      "website": "",
+      "industry": "",
+      "active": true
+    },
+    {
+      "name": "Meta3D",
+      "logo": "assets/companies/meta3d.webp",
+      "website": "",
+      "industry": "Proptech",
+      "active": true
+    },
+    {
+      "name": "Money Yard Financial Services",
+      "logo": "assets/companies/money-yard-financial-services.webp",
+      "website": "",
+      "industry": "Financial Services",
+      "active": true
+    },
+    {
+      "name": "The Real Tours and Travels",
+      "logo": "assets/companies/the-real-tours-and-travels.webp",
+      "website": "",
+      "industry": "Travel & Tourism",
+      "active": true
+    },
+    {
+      "name": "Shah and Doshi",
+      "logo": "assets/companies/shah-and-doshi.webp",
+      "website": "",
+      "industry": "Chartered Accountants",
+      "active": true
+    },
+    {
+      "name": "Vimrut",
+      "logo": "assets/companies/vimrut.webp",
+      "website": "",
+      "industry": "",
+      "active": true
+    }
+  ]
+}
